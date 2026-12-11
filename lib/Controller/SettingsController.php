@@ -3,13 +3,13 @@
 declare(strict_types=1);
 
 /**
- * SPDX-FileCopyrightText: 2026 Duplicate Finder Plus contributors
+ * SPDX-FileCopyrightText: 2026 TwinSweep contributors
  * SPDX-License-Identifier: AGPL-3.0-or-later
  */
 
-namespace OCA\DupFinderPlus\Controller;
+namespace OCA\TwinSweep\Controller;
 
-use OCA\DupFinderPlus\Service\SettingsService;
+use OCA\TwinSweep\Service\SettingsService;
 use OCP\AppFramework\Controller;
 use OCP\AppFramework\Http\JSONResponse;
 use OCP\IRequest;

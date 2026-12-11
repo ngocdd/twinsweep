@@ -1,17 +1,17 @@
-# Duplicate Finder Plus for Nextcloud
+# TwinSweep
 
 Find and safely remove duplicate files, documents, images and media across every
 account on a Nextcloud server. Self-hosted, admin-only, with a resumable background
 scanner, perceptual matching and a tamper-evident audit trail.
 
 * Nextcloud 31 – 35, PHP 8.1+
-* Admin-only app (`/apps/dupfinderplus`)
+* Admin-only app (`/apps/twinsweep`)
 * Files are **always moved to the Nextcloud trash**, never deleted permanently
 * Exact, near-duplicate and media matching
 * SHA-256 chained audit log
 * No external telemetry, no cloud calls
-* Documentation: <https://ngocdd.github.io/nextcloud-dupfinderplus/>
-* Issues: <https://github.com/ngocdd/nextcloud-dupfinderplus/issues>
+* Documentation: <https://ngocdd.github.io/twinsweep/>
+* Issues: <https://github.com/ngocdd/twinsweep/issues>
 
 ---
 
@@ -42,20 +42,20 @@ Additional behaviour:
 
 ## Install
 
-From the Nextcloud App Store, search for **Duplicate Finder Plus** (once published)
+From the Nextcloud App Store, search for **TwinSweep** (once published)
 or install the release archive from
-<https://github.com/ngocdd/nextcloud-dupfinderplus/releases>.
+<https://github.com/ngocdd/twinsweep/releases>.
 
 Manual installation from this repository:
 
 ```bash
-git clone https://github.com/ngocdd/nextcloud-dupfinderplus.git /tmp/dupfinderplus
-cp -r /tmp/dupfinderplus /var/www/nextcloud/custom_apps/dupfinderplus
-chown -R www-data:www-data /var/www/nextcloud/custom_apps/dupfinderplus
-sudo -u www-data php /var/www/nextcloud/occ app:enable dupfinderplus
+git clone https://github.com/ngocdd/twinsweep.git /tmp/twinsweep
+cp -r /tmp/twinsweep /var/www/nextcloud/custom_apps/twinsweep
+chown -R www-data:www-data /var/www/nextcloud/custom_apps/twinsweep
+sudo -u www-data php /var/www/nextcloud/occ app:enable twinsweep
 ```
 
-Then open **Apps → Duplicate Finder Plus** in the Nextcloud navigation as an
+Then open **Apps → TwinSweep** in the Nextcloud navigation as an
 administrator. Make sure the Nextcloud cron job is running; scans advance one
 batch per cron invocation:
 
@@ -75,7 +75,7 @@ Optional helpers, detected automatically or configured in the app settings:
 
 ## Using the app
 
-1. Open **Duplicate Finder Plus** from the app navigation (administrators only).
+1. Open **TwinSweep** from the app navigation (administrators only).
 2. Click **Scan now**. The first scan builds an index; later scans only hash new
    or changed files unless **Rehash everything** is enabled.
 3. Filter by duplicate type, review groups, and click a thumbnail to choose the
@@ -87,16 +87,16 @@ Optional helpers, detected automatically or configured in the app settings:
 To scan every user from the command line (and follow progress):
 
 ```bash
-occ dupfinderplus:scan --wait
-occ dupfinderplus:scan --scope=user --user=alice --wait
-occ dupfinderplus:status
-occ dupfinderplus:groups --type=image
-occ dupfinderplus:dedupe 42 --dry-run
-occ dupfinderplus:dedupe --all --yes
-occ dupfinderplus:cleanup --prune-missing
+occ twinsweep:scan --wait
+occ twinsweep:scan --scope=user --user=alice --wait
+occ twinsweep:status
+occ twinsweep:groups --type=image
+occ twinsweep:dedupe 42 --dry-run
+occ twinsweep:dedupe --all --yes
+occ twinsweep:cleanup --prune-missing
 ```
 
-> `dupfinderplus:dedupe` refuses to delete anything without `--yes`. Files still
+> `twinsweep:dedupe` refuses to delete anything without `--yes`. Files still
 > go to the trash.
 
 ---
@@ -104,7 +104,7 @@ occ dupfinderplus:cleanup --prune-missing
 ## Configuration
 
 All settings are available in the app under **Settings** and are stored in
-`oc_appconfig` under the `dupfinderplus` namespace.
+`oc_appconfig` under the `twinsweep` namespace.
 
 | Setting | Default | Notes |
 | --- | --- | --- |
@@ -125,7 +125,7 @@ All settings are available in the app under **Settings** and are stored in
 
 Detector/storage toggles apply to files indexed by later scans. If you turn a
 detector or storage off and want existing rows gone immediately, clear the index
-first (`occ dupfinderplus:cleanup --all`) and scan again.
+first (`occ twinsweep:cleanup --all`) and scan again.
 
 Because the distance threshold is capped at 7 and hashes are split into eight
 8-bit bands, the banding candidate filter is mathematically complete for the
@@ -222,8 +222,8 @@ php tests/algorithm-check.php
 Build a release tarball:
 
 ```bash
-cd dupfinderplus
-tar --exclude='./tests' --exclude='./wiki' -czf ../dupfinderplus-1.0.0.tar.gz .
+cd twinsweep
+tar --exclude='./tests' --exclude='./wiki' -czf ../twinsweep-1.0.0.tar.gz .
 ```
 
 ---

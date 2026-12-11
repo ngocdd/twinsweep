@@ -3,14 +3,14 @@
 declare(strict_types=1);
 
 /**
- * SPDX-FileCopyrightText: 2026 Duplicate Finder Plus contributors
+ * SPDX-FileCopyrightText: 2026 TwinSweep contributors
  * SPDX-License-Identifier: AGPL-3.0-or-later
  */
 
-namespace OCA\DupFinderPlus\BackgroundJob;
+namespace OCA\TwinSweep\BackgroundJob;
 
-use OCA\DupFinderPlus\Db\ScanMapper;
-use OCA\DupFinderPlus\Service\ScanRunner;
+use OCA\TwinSweep\Db\ScanMapper;
+use OCA\TwinSweep\Service\ScanRunner;
 use OCP\AppFramework\Utility\ITimeFactory;
 use OCP\BackgroundJob\TimedJob;
 use Psr\Log\LoggerInterface;
@@ -30,17 +30,17 @@ class ScanJob extends TimedJob {
 		try {
 			if ($this->scanRunner->autoScanDue()) {
 				$scan = $this->scanRunner->createScan('all', null, ['automatic' => true]);
-				$this->logger->info('Duplicate Finder Plus: scheduled automatic scan {scan}', ['scan' => $scan->getId()]);
+				$this->logger->info('TwinSweep: scheduled automatic scan {scan}', ['scan' => $scan->getId()]);
 			}
 		} catch (\Throwable $e) {
-			$this->logger->error('Duplicate Finder Plus: cannot schedule automatic scan: {error}', ['error' => $e->getMessage()]);
+			$this->logger->error('TwinSweep: cannot schedule automatic scan: {error}', ['error' => $e->getMessage()]);
 		}
 
 		foreach ($this->scanMapper->findActive() as $scan) {
 			try {
 				$this->scanRunner->processBatch((int)$scan->getId());
 			} catch (\Throwable $e) {
-				$this->logger->error('Duplicate Finder Plus: background scan {scan} failed: {error}', [
+				$this->logger->error('TwinSweep: background scan {scan} failed: {error}', [
 					'scan' => $scan->getId(),
 					'error' => $e->getMessage(),
 				]);

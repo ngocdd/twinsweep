@@ -1,11 +1,11 @@
 <?xml version="1.0"?>
 <info xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
       xsi:noNamespaceSchemaLocation="https://apps.nextcloud.com/schema/apps/info.xsd">
-    <id>dupfinderplus</id>
-    <name>Duplicate Finder Plus</name>
+    <id>twinsweep</id>
+    <name>TwinSweep</name>
     <summary>Find and safely remove duplicate files, documents, images and media</summary>
     <description><![CDATA[
-Duplicate Finder Plus scans every user home, group folder and (optionally) external storage and
+TwinSweep scans every user home, group folder and (optionally) external storage and
 detects duplicate content:
 
 * **Exact duplicates** — SHA-256 over the real file content, independent of name, path or owner.
@@ -28,44 +28,44 @@ The app is written for Nextcloud 31–35 and PHP 8.1+.
     <version>1.0.1</version>
     <licence>AGPL-3.0-or-later</licence>
     <author mail="ngocdd94@gmail.com" homepage="https://github.com/ngocdd">Oliver-Dang Dinh Ngoc</author>
-    <namespace>DupFinderPlus</namespace>
+    <namespace>TwinSweep</namespace>
     <documentation>
-        <user>https://ngocdd.github.io/nextcloud-dupfinderplus/</user>
-        <admin>https://ngocdd.github.io/nextcloud-dupfinderplus/</admin>
+        <user>https://ngocdd.github.io/twinsweep/</user>
+        <admin>https://ngocdd.github.io/twinsweep/</admin>
     </documentation>
     <category>files</category>
     <category>tools</category>
-    <website>https://ngocdd.github.io/nextcloud-dupfinderplus/</website>
-    <bugs>https://github.com/ngocdd/nextcloud-dupfinderplus/issues</bugs>
-    <repository type="git">https://github.com/ngocdd/nextcloud-dupfinderplus.git</repository>
-    <screenshot>https://ngocdd.github.io/nextcloud-dupfinderplus/assets/screenshots/01-duplicates.png</screenshot>
-    <screenshot>https://ngocdd.github.io/nextcloud-dupfinderplus/assets/screenshots/02-similar-images.png</screenshot>
-    <screenshot>https://ngocdd.github.io/nextcloud-dupfinderplus/assets/screenshots/06-preview-cleanup.png</screenshot>
-    <screenshot>https://ngocdd.github.io/nextcloud-dupfinderplus/assets/screenshots/03-scans.png</screenshot>
-    <screenshot>https://ngocdd.github.io/nextcloud-dupfinderplus/assets/screenshots/04-audit.png</screenshot>
-    <screenshot>https://ngocdd.github.io/nextcloud-dupfinderplus/assets/screenshots/05-settings.png</screenshot>
+    <website>https://ngocdd.github.io/twinsweep/</website>
+    <bugs>https://github.com/ngocdd/twinsweep/issues</bugs>
+    <repository type="git">https://github.com/ngocdd/twinsweep.git</repository>
+    <screenshot>https://ngocdd.github.io/twinsweep/assets/screenshots/01-duplicates.png</screenshot>
+    <screenshot>https://ngocdd.github.io/twinsweep/assets/screenshots/02-similar-images.png</screenshot>
+    <screenshot>https://ngocdd.github.io/twinsweep/assets/screenshots/06-preview-cleanup.png</screenshot>
+    <screenshot>https://ngocdd.github.io/twinsweep/assets/screenshots/03-scans.png</screenshot>
+    <screenshot>https://ngocdd.github.io/twinsweep/assets/screenshots/04-audit.png</screenshot>
+    <screenshot>https://ngocdd.github.io/twinsweep/assets/screenshots/05-settings.png</screenshot>
     <donation title="Donate via PayPal" type="paypal">https://www.paypal.com/paypalme/ngocdd</donation>
     <dependencies>
         <php min-version="8.1"/>
         <nextcloud min-version="31" max-version="35"/>
     </dependencies>
     <background-jobs>
-        <job>OCA\DupFinderPlus\BackgroundJob\ScanJob</job>
+        <job>OCA\TwinSweep\BackgroundJob\ScanJob</job>
     </background-jobs>
     <commands>
-        <command>OCA\DupFinderPlus\Command\ScanCommand</command>
-        <command>OCA\DupFinderPlus\Command\StatusCommand</command>
-        <command>OCA\DupFinderPlus\Command\GroupsCommand</command>
-        <command>OCA\DupFinderPlus\Command\DedupeCommand</command>
-        <command>OCA\DupFinderPlus\Command\CleanupCommand</command>
+        <command>OCA\TwinSweep\Command\ScanCommand</command>
+        <command>OCA\TwinSweep\Command\StatusCommand</command>
+        <command>OCA\TwinSweep\Command\GroupsCommand</command>
+        <command>OCA\TwinSweep\Command\DedupeCommand</command>
+        <command>OCA\TwinSweep\Command\CleanupCommand</command>
     </commands>
     <settings>
-        <admin>OCA\DupFinderPlus\Settings\Admin</admin>
+        <admin>OCA\TwinSweep\Settings\Admin</admin>
     </settings>
     <navigations>
         <navigation role="admin">
-            <name>Duplicate Finder Plus</name>
-            <route>dupfinderplus.page.index</route>
+            <name>TwinSweep</name>
+            <route>twinsweep.page.index</route>
             <icon>app.svg</icon>
             <type>link</type>
         </navigation>

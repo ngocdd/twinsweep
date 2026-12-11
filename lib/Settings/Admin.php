@@ -3,13 +3,13 @@
 declare(strict_types=1);
 
 /**
- * SPDX-FileCopyrightText: 2026 Duplicate Finder Plus contributors
+ * SPDX-FileCopyrightText: 2026 TwinSweep contributors
  * SPDX-License-Identifier: AGPL-3.0-or-later
  */
 
-namespace OCA\DupFinderPlus\Settings;
+namespace OCA\TwinSweep\Settings;
 
-use OCA\DupFinderPlus\Service\ScanRunner;
+use OCA\TwinSweep\Service\ScanRunner;
 use OCP\AppFramework\Http\TemplateResponse;
 use OCP\IURLGenerator;
 use OCP\Settings\ISettings;
@@ -23,10 +23,10 @@ class Admin implements ISettings {
 	}
 
 	public function getForm(): TemplateResponse {
-		Util::addStyle('dupfinderplus', 'dupfinderplus');
-		return new TemplateResponse('dupfinderplus', 'settings/admin', [
+		Util::addStyle('twinsweep', 'twinsweep');
+		return new TemplateResponse('twinsweep', 'settings/admin', [
 			'stats' => $this->scanRunner->stats(),
-			'appUrl' => $this->urlGenerator->linkToRoute('dupfinderplus.page.index'),
+			'appUrl' => $this->urlGenerator->linkToRoute('twinsweep.page.index'),
 		], '');
 	}
 

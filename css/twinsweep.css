@@ -1,11 +1,11 @@
 /**
- * SPDX-FileCopyrightText: 2026 Duplicate Finder Plus contributors
+ * SPDX-FileCopyrightText: 2026 TwinSweep contributors
  * SPDX-License-Identifier: AGPL-3.0-or-later
  */
 
 /* Layout ------------------------------------------------------------------ */
 
-#dupfinderplus-app.df-app {
+#twinsweep-app.df-app {
 	display: flex;
 	align-items: stretch;
 	flex: 1 1 auto;
@@ -17,7 +17,7 @@
 	background: var(--color-main-background, #fff);
 }
 
-#dupfinderplus-app .df-navigation {
+#twinsweep-app .df-navigation {
 	position: sticky;
 	top: 0;
 	display: flex;
@@ -33,7 +33,7 @@
 	overflow-y: auto;
 }
 
-#dupfinderplus-app .df-nav-list {
+#twinsweep-app .df-nav-list {
 	display: flex;
 	flex-direction: column;
 	gap: 4px;
@@ -42,7 +42,7 @@
 	list-style: none;
 }
 
-#dupfinderplus-app .df-nav-item {
+#twinsweep-app .df-nav-item {
 	display: flex;
 	align-items: center;
 	gap: 12px;
@@ -59,23 +59,23 @@
 	transition: background-color 120ms ease, color 120ms ease;
 }
 
-#dupfinderplus-app .df-nav-item:hover,
-#dupfinderplus-app .df-nav-item:focus-visible {
+#twinsweep-app .df-nav-item:hover,
+#twinsweep-app .df-nav-item:focus-visible {
 	background: var(--color-background-hover, rgba(0, 0, 0, 0.05));
 }
 
-#dupfinderplus-app .df-nav-item.is-active {
+#twinsweep-app .df-nav-item.is-active {
 	background: var(--color-primary-element-light, rgba(0, 102, 204, 0.12));
 	color: var(--color-primary-element, #0066cc);
 }
 
-#dupfinderplus-app .df-nav-icon {
+#twinsweep-app .df-nav-icon {
 	display: inline-flex;
 	color: currentColor;
 	opacity: 0.85;
 }
 
-#dupfinderplus-app .df-nav-footer {
+#twinsweep-app .df-nav-footer {
 	padding: 16px 10px 4px;
 	border-top: 1px solid var(--color-border, #ededed);
 	color: var(--color-text-maxcontrast, #6b6b6b);
@@ -83,17 +83,17 @@
 	line-height: 1.5;
 }
 
-#dupfinderplus-app .df-nav-status {
+#twinsweep-app .df-nav-status {
 	margin-bottom: 10px;
 	min-height: 18px;
 }
 
-#dupfinderplus-app .df-nav-status strong {
+#twinsweep-app .df-nav-status strong {
 	color: var(--color-main-text, #222);
 	font-weight: 600;
 }
 
-#dupfinderplus-app .df-content {
+#twinsweep-app .df-content {
 	flex: 1 1 auto;
 	min-width: 0;
 	margin: 0;
@@ -104,7 +104,7 @@
 
 /* Header ------------------------------------------------------------------ */
 
-#dupfinderplus-app .df-header {
+#twinsweep-app .df-header {
 	position: sticky;
 	top: 0;
 	z-index: 5;
@@ -121,21 +121,21 @@
 	backdrop-filter: blur(6px);
 }
 
-#dupfinderplus-app .df-header h1 {
+#twinsweep-app .df-header h1 {
 	margin: 0 0 4px;
 	font-size: 26px;
 	font-weight: 700;
 	letter-spacing: -0.02em;
 }
 
-#dupfinderplus-app .df-subtitle {
+#twinsweep-app .df-subtitle {
 	margin: 0;
 	max-width: 720px;
 	color: var(--color-text-maxcontrast, #6b6b6b);
 	font-size: 14px;
 }
 
-#dupfinderplus-app .df-header-actions {
+#twinsweep-app .df-header-actions {
 	display: flex;
 	align-items: center;
 	gap: 10px;
@@ -144,7 +144,7 @@
 
 /* Buttons ----------------------------------------------------------------- */
 
-#dupfinderplus-app .df-btn {
+#twinsweep-app .df-btn {
 	display: inline-flex;
 	align-items: center;
 	justify-content: center;
@@ -161,57 +161,57 @@
 	white-space: nowrap;
 }
 
-#dupfinderplus-app .df-btn:active:not(:disabled) {
+#twinsweep-app .df-btn:active:not(:disabled) {
 	transform: translateY(1px);
 }
 
-#dupfinderplus-app .df-btn:disabled {
+#twinsweep-app .df-btn:disabled {
 	opacity: 0.45;
 	cursor: not-allowed;
 }
 
-#dupfinderplus-app .df-btn-primary {
+#twinsweep-app .df-btn-primary {
 	background: var(--color-primary-element, #0066cc);
 	color: var(--color-primary-text, #fff);
 }
 
-#dupfinderplus-app .df-btn-primary:hover:not(:disabled) {
+#twinsweep-app .df-btn-primary:hover:not(:disabled) {
 	background: var(--color-primary-element-hover, #0059b3);
 }
 
-#dupfinderplus-app .df-btn-secondary {
+#twinsweep-app .df-btn-secondary {
 	background: var(--color-background-hover, rgba(0, 0, 0, 0.05));
 	color: var(--color-main-text, #222);
 	border-color: var(--color-border, #ededed);
 }
 
-#dupfinderplus-app .df-btn-secondary:hover:not(:disabled) {
+#twinsweep-app .df-btn-secondary:hover:not(:disabled) {
 	border-color: var(--color-border-dark, #c9c9c9);
 }
 
-#dupfinderplus-app .df-btn-ghost {
+#twinsweep-app .df-btn-ghost {
 	background: transparent;
 	color: var(--color-main-text, #222);
 	border-color: var(--color-border, #ededed);
 }
 
-#dupfinderplus-app .df-btn-ghost:hover:not(:disabled) {
+#twinsweep-app .df-btn-ghost:hover:not(:disabled) {
 	background: var(--color-background-hover, rgba(0, 0, 0, 0.05));
 }
 
-#dupfinderplus-app .df-btn-danger {
+#twinsweep-app .df-btn-danger {
 	background: #d33;
 	color: #fff;
 }
 
-#dupfinderplus-app .df-btn-small {
+#twinsweep-app .df-btn-small {
 	min-height: 30px;
 	padding: 5px 10px;
 	font-size: 12.5px;
 	border-radius: var(--border-radius, 8px);
 }
 
-#dupfinderplus-app .df-icon-btn {
+#twinsweep-app .df-icon-btn {
 	display: inline-flex;
 	align-items: center;
 	justify-content: center;
@@ -225,14 +225,14 @@
 	cursor: pointer;
 }
 
-#dupfinderplus-app .df-icon-btn:hover {
+#twinsweep-app .df-icon-btn:hover {
 	background: var(--color-background-hover, rgba(0, 0, 0, 0.05));
 	color: var(--color-main-text, #222);
 }
 
 /* Pills ------------------------------------------------------------------- */
 
-#dupfinderplus-app .df-pill {
+#twinsweep-app .df-pill {
 	display: inline-flex;
 	align-items: center;
 	gap: 8px;
@@ -245,38 +245,38 @@
 	white-space: nowrap;
 }
 
-#dupfinderplus-app .df-pill-dot {
+#twinsweep-app .df-pill-dot {
 	width: 8px;
 	height: 8px;
 	border-radius: 50%;
 	background: var(--color-text-maxcontrast, #6b6b6b);
 }
 
-#dupfinderplus-app .df-pill-running {
+#twinsweep-app .df-pill-running {
 	color: var(--color-primary-element, #0066cc);
 	background: var(--color-primary-element-light, rgba(0, 102, 204, 0.12));
 }
 
-#dupfinderplus-app .df-pill-running .df-pill-dot {
+#twinsweep-app .df-pill-running .df-pill-dot {
 	background: currentColor;
 	animation: df-pulse 1.4s ease-in-out infinite;
 }
 
-#dupfinderplus-app .df-pill-done {
+#twinsweep-app .df-pill-done {
 	color: #1d7a3a;
 	background: var(--color-success-light, rgba(42, 138, 74, 0.12));
 }
 
-#dupfinderplus-app .df-pill-done .df-pill-dot {
+#twinsweep-app .df-pill-done .df-pill-dot {
 	background: currentColor;
 }
 
-#dupfinderplus-app .df-pill-error {
+#twinsweep-app .df-pill-error {
 	color: #b42318;
 	background: var(--color-error-light, rgba(221, 51, 51, 0.12));
 }
 
-#dupfinderplus-app .df-pill-error .df-pill-dot {
+#twinsweep-app .df-pill-error .df-pill-dot {
 	background: currentColor;
 }
 
@@ -285,37 +285,37 @@
 	50% { opacity: 0.35; transform: scale(0.75); }
 }
 
-#dupfinderplus-app [hidden] {
+#twinsweep-app [hidden] {
 	display: none !important;
 }
 
 /* Tabs -------------------------------------------------------------------- */
 
-#dupfinderplus-app .df-tab {
+#twinsweep-app .df-tab {
 	display: none;
 }
 
-#dupfinderplus-app .df-tab.is-active {
+#twinsweep-app .df-tab.is-active {
 	display: block;
 }
 
 /* Stats ------------------------------------------------------------------- */
 
-#dupfinderplus-app .df-stats {
+#twinsweep-app .df-stats {
 	display: grid;
 	grid-template-columns: repeat(auto-fit, minmax(185px, 1fr));
 	gap: 14px;
 	margin-bottom: 22px;
 }
 
-#dupfinderplus-app .df-stat {
+#twinsweep-app .df-stat {
 	padding: 18px 20px;
 	border: 1px solid var(--color-border, #ededed);
 	border-radius: var(--border-radius-large, 12px);
 	background: var(--color-main-background, #fff);
 }
 
-#dupfinderplus-app .df-stat-label {
+#twinsweep-app .df-stat-label {
 	margin-bottom: 6px;
 	color: var(--color-text-maxcontrast, #6b6b6b);
 	font-size: 12px;
@@ -324,13 +324,13 @@
 	text-transform: uppercase;
 }
 
-#dupfinderplus-app .df-stat-value {
+#twinsweep-app .df-stat-value {
 	font-size: 26px;
 	font-weight: 700;
 	letter-spacing: -0.02em;
 }
 
-#dupfinderplus-app .df-stat-hint {
+#twinsweep-app .df-stat-hint {
 	margin-top: 4px;
 	color: var(--color-text-maxcontrast, #6b6b6b);
 	font-size: 12px;
@@ -338,7 +338,7 @@
 
 /* Progress ---------------------------------------------------------------- */
 
-#dupfinderplus-app .df-progress-card {
+#twinsweep-app .df-progress-card {
 	margin-bottom: 18px;
 	padding: 16px 18px;
 	border: 1px solid var(--color-primary-element-light, rgba(0, 102, 204, 0.25));
@@ -346,7 +346,7 @@
 	background: var(--color-primary-element-light, rgba(0, 102, 204, 0.08));
 }
 
-#dupfinderplus-app .df-progress-head {
+#twinsweep-app .df-progress-head {
 	display: flex;
 	align-items: center;
 	justify-content: space-between;
@@ -355,14 +355,14 @@
 	font-size: 14px;
 }
 
-#dupfinderplus-app .df-progress-bar {
+#twinsweep-app .df-progress-bar {
 	height: 8px;
 	border-radius: 999px;
 	background: var(--color-background-dark, rgba(0, 0, 0, 0.12));
 	overflow: hidden;
 }
 
-#dupfinderplus-app .df-progress-bar > span {
+#twinsweep-app .df-progress-bar > span {
 	display: block;
 	height: 100%;
 	border-radius: inherit;
@@ -370,7 +370,7 @@
 	transition: width 400ms ease;
 }
 
-#dupfinderplus-app .df-progress-meta {
+#twinsweep-app .df-progress-meta {
 	display: flex;
 	flex-wrap: wrap;
 	gap: 14px;
@@ -381,7 +381,7 @@
 
 /* Toolbar and chips ------------------------------------------------------- */
 
-#dupfinderplus-app .df-toolbar {
+#twinsweep-app .df-toolbar {
 	display: flex;
 	align-items: center;
 	justify-content: space-between;
@@ -390,13 +390,13 @@
 	flex-wrap: wrap;
 }
 
-#dupfinderplus-app .df-chips {
+#twinsweep-app .df-chips {
 	display: flex;
 	flex-wrap: wrap;
 	gap: 8px;
 }
 
-#dupfinderplus-app .df-chip {
+#twinsweep-app .df-chip {
 	display: inline-flex;
 	align-items: center;
 	gap: 7px;
@@ -411,18 +411,18 @@
 	transition: background-color 120ms ease, border-color 120ms ease;
 }
 
-#dupfinderplus-app .df-chip:hover {
+#twinsweep-app .df-chip:hover {
 	background: var(--color-background-hover, rgba(0, 0, 0, 0.05));
 }
 
-#dupfinderplus-app .df-chip.is-active {
+#twinsweep-app .df-chip.is-active {
 	border-color: var(--color-primary-element, #0066cc);
 	background: var(--color-primary-element-light, rgba(0, 102, 204, 0.12));
 	color: var(--color-primary-element, #0066cc);
 	font-weight: 600;
 }
 
-#dupfinderplus-app .df-chip-count {
+#twinsweep-app .df-chip-count {
 	min-width: 20px;
 	padding: 1px 6px;
 	border-radius: 999px;
@@ -432,25 +432,25 @@
 	text-align: center;
 }
 
-#dupfinderplus-app .df-chip.is-active .df-chip-count {
+#twinsweep-app .df-chip.is-active .df-chip-count {
 	background: var(--color-primary-element, #0066cc);
 	color: var(--color-primary-text, #fff);
 }
 
-#dupfinderplus-app .df-toolbar-actions {
+#twinsweep-app .df-toolbar-actions {
 	display: flex;
 	gap: 8px;
 }
 
 /* Group cards ------------------------------------------------------------- */
 
-#dupfinderplus-app .df-groups {
+#twinsweep-app .df-groups {
 	display: flex;
 	flex-direction: column;
 	gap: 16px;
 }
 
-#dupfinderplus-app .df-group {
+#twinsweep-app .df-group {
 	border: 1px solid var(--color-border, #ededed);
 	border-radius: var(--border-radius-large, 14px);
 	background: var(--color-main-background, #fff);
@@ -458,16 +458,16 @@
 	transition: border-color 120ms ease, box-shadow 120ms ease;
 }
 
-#dupfinderplus-app .df-group:hover {
+#twinsweep-app .df-group:hover {
 	border-color: var(--color-border-dark, #c9c9c9);
 }
 
-#dupfinderplus-app .df-group.is-selected {
+#twinsweep-app .df-group.is-selected {
 	border-color: var(--color-primary-element, #0066cc);
 	box-shadow: 0 0 0 1px var(--color-primary-element, #0066cc);
 }
 
-#dupfinderplus-app .df-group-head {
+#twinsweep-app .df-group-head {
 	display: flex;
 	align-items: center;
 	gap: 12px;
@@ -477,7 +477,7 @@
 	flex-wrap: wrap;
 }
 
-#dupfinderplus-app .df-group-title {
+#twinsweep-app .df-group-title {
 	display: flex;
 	align-items: center;
 	gap: 9px;
@@ -485,7 +485,7 @@
 	font-weight: 650;
 }
 
-#dupfinderplus-app .df-group-meta {
+#twinsweep-app .df-group-meta {
 	display: flex;
 	align-items: center;
 	gap: 14px;
@@ -495,7 +495,7 @@
 	flex-wrap: wrap;
 }
 
-#dupfinderplus-app .df-type-badge {
+#twinsweep-app .df-type-badge {
 	display: inline-flex;
 	align-items: center;
 	gap: 6px;
@@ -509,13 +509,13 @@
 	color: var(--color-main-text, #222);
 }
 
-#dupfinderplus-app .df-type-exact { background: rgba(0, 102, 204, 0.16); }
-#dupfinderplus-app .df-type-image { background: rgba(155, 81, 224, 0.17); }
-#dupfinderplus-app .df-type-document { background: rgba(217, 128, 0, 0.18); }
-#dupfinderplus-app .df-type-archive { background: rgba(42, 138, 74, 0.17); }
-#dupfinderplus-app .df-type-media { background: rgba(216, 62, 91, 0.16); }
+#twinsweep-app .df-type-exact { background: rgba(0, 102, 204, 0.16); }
+#twinsweep-app .df-type-image { background: rgba(155, 81, 224, 0.17); }
+#twinsweep-app .df-type-document { background: rgba(217, 128, 0, 0.18); }
+#twinsweep-app .df-type-archive { background: rgba(42, 138, 74, 0.17); }
+#twinsweep-app .df-type-media { background: rgba(216, 62, 91, 0.16); }
 
-#dupfinderplus-app .df-wasted {
+#twinsweep-app .df-wasted {
 	display: inline-flex;
 	align-items: center;
 	gap: 5px;
@@ -523,7 +523,7 @@
 	font-weight: 650;
 }
 
-#dupfinderplus-app .df-checkbox {
+#twinsweep-app .df-checkbox {
 	display: inline-flex;
 	align-items: center;
 	gap: 8px;
@@ -533,21 +533,21 @@
 	user-select: none;
 }
 
-#dupfinderplus-app .df-checkbox input {
+#twinsweep-app .df-checkbox input {
 	width: 17px;
 	height: 17px;
 	accent-color: var(--color-primary-element, #0066cc);
 	cursor: pointer;
 }
 
-#dupfinderplus-app .df-members {
+#twinsweep-app .df-members {
 	display: grid;
 	grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
 	gap: 12px;
 	padding: 16px 18px;
 }
 
-#dupfinderplus-app .df-member {
+#twinsweep-app .df-member {
 	position: relative;
 	display: flex;
 	flex-direction: column;
@@ -559,20 +559,20 @@
 	transition: border-color 120ms ease, box-shadow 120ms ease;
 }
 
-#dupfinderplus-app .df-member:hover {
+#twinsweep-app .df-member:hover {
 	border-color: var(--color-border-dark, #c9c9c9);
 }
 
-#dupfinderplus-app .df-member.is-keeper {
+#twinsweep-app .df-member.is-keeper {
 	border-color: var(--color-primary-element, #0066cc);
 	box-shadow: 0 0 0 1px var(--color-primary-element, #0066cc);
 }
 
-#dupfinderplus-app .df-member.is-excluded {
+#twinsweep-app .df-member.is-excluded {
 	opacity: 0.62;
 }
 
-#dupfinderplus-app .df-thumb {
+#twinsweep-app .df-thumb {
 	position: relative;
 	display: flex;
 	align-items: center;
@@ -582,31 +582,31 @@
 	overflow: hidden;
 }
 
-#dupfinderplus-app .df-thumb img {
+#twinsweep-app .df-thumb img {
 	width: 100%;
 	height: 100%;
 	object-fit: cover;
 	display: block;
 }
 
-#dupfinderplus-app .df-thumb img.is-broken {
+#twinsweep-app .df-thumb img.is-broken {
 	display: none;
 }
 
-#dupfinderplus-app .df-thumb-icon {
+#twinsweep-app .df-thumb-icon {
 	display: none;
 	color: var(--color-text-maxcontrast, #6b6b6b);
 }
 
-#dupfinderplus-app .df-thumb.is-fallback .df-thumb-icon {
+#twinsweep-app .df-thumb.is-fallback .df-thumb-icon {
 	display: block;
 }
 
-#dupfinderplus-app .df-thumb.is-fallback img {
+#twinsweep-app .df-thumb.is-fallback img {
 	display: none;
 }
 
-#dupfinderplus-app .df-member-body {
+#twinsweep-app .df-member-body {
 	display: flex;
 	flex-direction: column;
 	gap: 4px;
@@ -614,7 +614,7 @@
 	min-width: 0;
 }
 
-#dupfinderplus-app .df-member-name {
+#twinsweep-app .df-member-name {
 	font-size: 13.5px;
 	font-weight: 600;
 	overflow: hidden;
@@ -622,7 +622,7 @@
 	white-space: nowrap;
 }
 
-#dupfinderplus-app .df-member-path {
+#twinsweep-app .df-member-path {
 	overflow: hidden;
 	text-overflow: ellipsis;
 	white-space: nowrap;
@@ -630,7 +630,7 @@
 	font-size: 11.5px;
 }
 
-#dupfinderplus-app .df-member-meta {
+#twinsweep-app .df-member-meta {
 	display: flex;
 	align-items: center;
 	justify-content: space-between;
@@ -640,7 +640,7 @@
 	font-size: 11.5px;
 }
 
-#dupfinderplus-app .df-keeper-badge {
+#twinsweep-app .df-keeper-badge {
 	position: absolute;
 	top: 8px;
 	inset-inline-start: 8px;
@@ -656,14 +656,14 @@
 	box-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
 }
 
-#dupfinderplus-app .df-distance {
+#twinsweep-app .df-distance {
 	padding: 2px 7px;
 	border-radius: 999px;
 	background: var(--color-background-dark, rgba(0, 0, 0, 0.07));
 	font-variant-numeric: tabular-nums;
 }
 
-#dupfinderplus-app .df-member-select {
+#twinsweep-app .df-member-select {
 	position: absolute;
 	top: 8px;
 	inset-inline-end: 8px;
@@ -676,7 +676,7 @@
 	border-radius: 4px;
 }
 
-#dupfinderplus-app .df-group-foot {
+#twinsweep-app .df-group-foot {
 	display: flex;
 	align-items: center;
 	justify-content: space-between;
@@ -687,20 +687,20 @@
 	flex-wrap: wrap;
 }
 
-#dupfinderplus-app .df-group-foot-actions {
+#twinsweep-app .df-group-foot-actions {
 	display: flex;
 	gap: 8px;
 	flex-wrap: wrap;
 }
 
-#dupfinderplus-app .df-group-hint {
+#twinsweep-app .df-group-hint {
 	color: var(--color-text-maxcontrast, #6b6b6b);
 	font-size: 12px;
 }
 
 /* Empty and loading ------------------------------------------------------- */
 
-#dupfinderplus-app .df-empty {
+#twinsweep-app .df-empty {
 	display: flex;
 	flex-direction: column;
 	align-items: center;
@@ -713,16 +713,16 @@
 	text-align: center;
 }
 
-#dupfinderplus-app .df-empty strong {
+#twinsweep-app .df-empty strong {
 	color: var(--color-main-text, #222);
 	font-size: 16px;
 }
 
-#dupfinderplus-app .df-empty svg {
+#twinsweep-app .df-empty svg {
 	opacity: 0.5;
 }
 
-#dupfinderplus-app .df-loading {
+#twinsweep-app .df-loading {
 	display: flex;
 	align-items: center;
 	justify-content: center;
@@ -730,7 +730,7 @@
 	color: var(--color-text-maxcontrast, #6b6b6b);
 }
 
-#dupfinderplus-app .df-skeleton {
+#twinsweep-app .df-skeleton {
 	height: 96px;
 	border-radius: var(--border-radius-large, 12px);
 	background: linear-gradient(90deg,
@@ -748,7 +748,7 @@
 
 /* Pagination -------------------------------------------------------------- */
 
-#dupfinderplus-app .df-pagination {
+#twinsweep-app .df-pagination {
 	display: flex;
 	align-items: center;
 	justify-content: center;
@@ -760,28 +760,28 @@
 
 /* Tables ------------------------------------------------------------------ */
 
-#dupfinderplus-app .df-table-wrap {
+#twinsweep-app .df-table-wrap {
 	overflow-x: auto;
 	border: 1px solid var(--color-border, #ededed);
 	border-radius: var(--border-radius-large, 12px);
 	background: var(--color-main-background, #fff);
 }
 
-#dupfinderplus-app table.df-table {
+#twinsweep-app table.df-table {
 	width: 100%;
 	border-collapse: collapse;
 	font-size: 13px;
 }
 
-#dupfinderplus-app table.df-table th,
-#dupfinderplus-app table.df-table td {
+#twinsweep-app table.df-table th,
+#twinsweep-app table.df-table td {
 	padding: 11px 14px;
 	border-bottom: 1px solid var(--color-border, #ededed);
 	text-align: start;
 	vertical-align: top;
 }
 
-#dupfinderplus-app table.df-table th {
+#twinsweep-app table.df-table th {
 	background: var(--color-background-hover, rgba(0, 0, 0, 0.025));
 	color: var(--color-text-maxcontrast, #6b6b6b);
 	font-size: 11.5px;
@@ -791,16 +791,16 @@
 	white-space: nowrap;
 }
 
-#dupfinderplus-app table.df-table tr:last-child td {
+#twinsweep-app table.df-table tr:last-child td {
 	border-bottom: 0;
 }
 
-#dupfinderplus-app table.df-table td.df-num {
+#twinsweep-app table.df-table td.df-num {
 	font-variant-numeric: tabular-nums;
 	white-space: nowrap;
 }
 
-#dupfinderplus-app .df-status-badge {
+#twinsweep-app .df-status-badge {
 	display: inline-block;
 	padding: 2px 8px;
 	border-radius: 999px;
@@ -811,57 +811,57 @@
 	background: var(--color-background-dark, rgba(0, 0, 0, 0.08));
 }
 
-#dupfinderplus-app .df-status-done { background: rgba(42, 138, 74, 0.16); color: #237a40; }
-#dupfinderplus-app .df-status-failed { background: rgba(221, 51, 51, 0.16); color: #b32626; }
-#dupfinderplus-app .df-status-running { background: rgba(0, 102, 204, 0.16); color: #0059b3; }
-#dupfinderplus-app .df-status-cancelled { background: rgba(107, 107, 107, 0.16); color: #555; }
+#twinsweep-app .df-status-done { background: rgba(42, 138, 74, 0.16); color: #237a40; }
+#twinsweep-app .df-status-failed { background: rgba(221, 51, 51, 0.16); color: #b32626; }
+#twinsweep-app .df-status-running { background: rgba(0, 102, 204, 0.16); color: #0059b3; }
+#twinsweep-app .df-status-cancelled { background: rgba(107, 107, 107, 0.16); color: #555; }
 
-#dupfinderplus-app .df-mono {
+#twinsweep-app .df-mono {
 	font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
 	font-size: 11.5px;
 }
 
-#dupfinderplus-app .df-muted {
+#twinsweep-app .df-muted {
 	color: var(--color-text-maxcontrast, #6b6b6b);
 	font-size: 12.5px;
 }
 
 /* Scan panel -------------------------------------------------------------- */
 
-#dupfinderplus-app .df-scan-panel {
+#twinsweep-app .df-scan-panel {
 	display: grid;
 	gap: 16px;
 	grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
 	margin-bottom: 28px;
 }
 
-#dupfinderplus-app .df-card {
+#twinsweep-app .df-card {
 	padding: 18px 20px;
 	border: 1px solid var(--color-border, #ededed);
 	border-radius: var(--border-radius-large, 12px);
 	background: var(--color-main-background, #fff);
 }
 
-#dupfinderplus-app .df-card h3 {
+#twinsweep-app .df-card h3 {
 	margin: 0 0 12px;
 	font-size: 15px;
 }
 
-#dupfinderplus-app .df-field {
+#twinsweep-app .df-field {
 	display: flex;
 	flex-direction: column;
 	gap: 6px;
 	margin-bottom: 12px;
 }
 
-#dupfinderplus-app .df-field > label {
+#twinsweep-app .df-field > label {
 	font-size: 12.5px;
 	font-weight: 600;
 	color: var(--color-text-maxcontrast, #6b6b6b);
 }
 
-#dupfinderplus-app select.df-input,
-#dupfinderplus-app input.df-input {
+#twinsweep-app select.df-input,
+#twinsweep-app input.df-input {
 	min-height: 38px;
 	padding: 7px 10px;
 	border: 1px solid var(--color-border-dark, #c9c9c9);
@@ -871,30 +871,30 @@
 	font-size: 14px;
 }
 
-#dupfinderplus-app input.df-input[type="number"] {
+#twinsweep-app input.df-input[type="number"] {
 	max-width: 180px;
 }
 
-#dupfinderplus-app .df-inline {
+#twinsweep-app .df-inline {
 	display: flex;
 	align-items: center;
 	gap: 10px;
 	flex-wrap: wrap;
 }
 
-#dupfinderplus-app .df-section-title {
+#twinsweep-app .df-section-title {
 	margin: 28px 0 12px;
 	font-size: 17px;
 }
 
-#dupfinderplus-app .df-tab-heading {
+#twinsweep-app .df-tab-heading {
 	display: flex;
 	align-items: flex-start;
 	justify-content: space-between;
 	gap: 16px;
 }
 
-#dupfinderplus-app .df-danger-zone {
+#twinsweep-app .df-danger-zone {
 	display: flex;
 	align-items: center;
 	justify-content: space-between;
@@ -905,7 +905,7 @@
 	background: var(--color-error-light, rgba(221, 51, 51, 0.06));
 }
 
-#dupfinderplus-app .df-danger-zone p {
+#twinsweep-app .df-danger-zone p {
 	margin: 4px 0 0;
 	color: var(--color-text-maxcontrast, #6b6b6b);
 	font-size: 12.5px;
@@ -914,38 +914,38 @@
 
 /* Settings ---------------------------------------------------------------- */
 
-#dupfinderplus-app .df-settings-form {
+#twinsweep-app .df-settings-form {
 	display: flex;
 	flex-direction: column;
 	gap: 18px;
 	max-width: 980px;
 }
 
-#dupfinderplus-app .df-settings-group {
+#twinsweep-app .df-settings-group {
 	border: 1px solid var(--color-border, #ededed);
 	border-radius: var(--border-radius-large, 12px);
 	background: var(--color-main-background, #fff);
 	padding: 20px 22px;
 }
 
-#dupfinderplus-app .df-settings-group h3 {
+#twinsweep-app .df-settings-group h3 {
 	margin: 0 0 6px;
 	font-size: 15.5px;
 }
 
-#dupfinderplus-app .df-settings-group > p {
+#twinsweep-app .df-settings-group > p {
 	margin: 0 0 16px;
 	color: var(--color-text-maxcontrast, #6b6b6b);
 	font-size: 12.5px;
 }
 
-#dupfinderplus-app .df-settings-grid {
+#twinsweep-app .df-settings-grid {
 	display: grid;
 	grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
 	gap: 16px 24px;
 }
 
-#dupfinderplus-app .df-toggle {
+#twinsweep-app .df-toggle {
 	display: flex;
 	align-items: flex-start;
 	gap: 10px;
@@ -953,14 +953,14 @@
 	font-size: 13.5px;
 }
 
-#dupfinderplus-app .df-toggle input {
+#twinsweep-app .df-toggle input {
 	width: 18px;
 	height: 18px;
 	margin-top: 1px;
 	accent-color: var(--color-primary-element, #0066cc);
 }
 
-#dupfinderplus-app .df-toggle small {
+#twinsweep-app .df-toggle small {
 	display: block;
 	margin-top: 2px;
 	color: var(--color-text-maxcontrast, #6b6b6b);
@@ -968,7 +968,7 @@
 	line-height: 1.4;
 }
 
-#dupfinderplus-app .df-settings-actions {
+#twinsweep-app .df-settings-actions {
 	position: sticky;
 	bottom: 0;
 	display: flex;
@@ -1093,11 +1093,11 @@
 /* Responsive -------------------------------------------------------------- */
 
 @media (max-width: 900px) {
-	#dupfinderplus-app.df-app {
+	#twinsweep-app.df-app {
 		flex-direction: column;
 	}
 
-	#dupfinderplus-app .df-navigation {
+	#twinsweep-app .df-navigation {
 		position: static;
 		flex: 0 0 auto;
 		width: 100%;
@@ -1107,12 +1107,12 @@
 		border-bottom: 1px solid var(--color-border, #ededed);
 	}
 
-	#dupfinderplus-app .df-nav-list {
+	#twinsweep-app .df-nav-list {
 		flex-direction: row;
 		overflow-x: auto;
 	}
 
-	#dupfinderplus-app .df-nav-item {
+	#twinsweep-app .df-nav-item {
 		width: auto;
 		padding: 9px 11px;
 		gap: 7px;
@@ -1120,28 +1120,28 @@
 		white-space: nowrap;
 	}
 
-	#dupfinderplus-app .df-nav-footer {
+	#twinsweep-app .df-nav-footer {
 		display: none;
 	}
 
-	#dupfinderplus-app .df-content {
+	#twinsweep-app .df-content {
 		padding: 0 16px 40px;
 	}
 
-	#dupfinderplus-app .df-header {
+	#twinsweep-app .df-header {
 		position: static;
 		flex-direction: column;
 		gap: 14px;
 		padding-top: 20px;
 	}
 
-	#dupfinderplus-app .df-members {
+	#twinsweep-app .df-members {
 		grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
 	}
 }
 
 @media (prefers-reduced-motion: reduce) {
-	#dupfinderplus-app *,
+	#twinsweep-app *,
 	.df-modal-backdrop * {
 		animation-duration: 0.01ms !important;
 		transition-duration: 0.01ms !important;

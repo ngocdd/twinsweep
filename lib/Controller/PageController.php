@@ -3,15 +3,15 @@
 declare(strict_types=1);
 
 /**
- * SPDX-FileCopyrightText: 2026 Duplicate Finder Plus contributors
+ * SPDX-FileCopyrightText: 2026 TwinSweep contributors
  * SPDX-License-Identifier: AGPL-3.0-or-later
  */
 
-namespace OCA\DupFinderPlus\Controller;
+namespace OCA\TwinSweep\Controller;
 
-use OCA\DupFinderPlus\Db\FileEntryMapper;
-use OCA\DupFinderPlus\Service\NodeResolver;
-use OCA\DupFinderPlus\Service\SettingsService;
+use OCA\TwinSweep\Db\FileEntryMapper;
+use OCA\TwinSweep\Service\NodeResolver;
+use OCA\TwinSweep\Service\SettingsService;
 use OCP\App\IAppManager;
 use OCP\AppFramework\Controller;
 use OCP\AppFramework\Http;
@@ -48,22 +48,22 @@ class PageController extends Controller {
 	public function index(): Response {
 		$user = $this->userSession->getUser();
 		if ($user === null || !$this->groupManager->isAdmin($user->getUID())) {
-			$response = new TemplateResponse('dupfinderplus', 'forbidden', [
+			$response = new TemplateResponse('twinsweep', 'forbidden', [
 				'homeUrl' => $this->urlGenerator->linkToDefaultPageUrl(),
 			], 'guest');
 			$response->setStatus(Http::STATUS_FORBIDDEN);
 			return $response;
 		}
 
-		Util::addScript('dupfinderplus', 'dupfinderplus');
-		Util::addStyle('dupfinderplus', 'dupfinderplus');
+		Util::addScript('twinsweep', 'twinsweep');
+		Util::addStyle('twinsweep', 'twinsweep');
 
-		return new TemplateResponse('dupfinderplus', 'index', [
+		return new TemplateResponse('twinsweep', 'index', [
 			'clientConfig' => array_merge($this->settings->getClientConfig(), [
-				'baseUrl' => rtrim($this->urlGenerator->linkToRoute('dupfinderplus.page.index'), '/'),
-				'previewUrl' => $this->urlGenerator->linkToRoute('dupfinderplus.page.preview', ['fileId' => 0]),
+				'baseUrl' => rtrim($this->urlGenerator->linkToRoute('twinsweep.page.index'), '/'),
+				'previewUrl' => $this->urlGenerator->linkToRoute('twinsweep.page.preview', ['fileId' => 0]),
 				'userId' => $user->getUID(),
-				'version' => $this->appManager->getAppInfo('dupfinderplus')['version'] ?? '1.0.1',
+				'version' => $this->appManager->getAppInfo('twinsweep')['version'] ?? '1.0.1',
 			]),
 			'initialStats' => [],
 		], 'user');

@@ -3,14 +3,14 @@
 declare(strict_types=1);
 
 /**
- * SPDX-FileCopyrightText: 2026 Duplicate Finder Plus contributors
+ * SPDX-FileCopyrightText: 2026 TwinSweep contributors
  * SPDX-License-Identifier: AGPL-3.0-or-later
  */
 
-namespace OCA\DupFinderPlus\Command;
+namespace OCA\TwinSweep\Command;
 
-use OCA\DupFinderPlus\Db\GroupMapper;
-use OCA\DupFinderPlus\Service\DedupeService;
+use OCA\TwinSweep\Db\GroupMapper;
+use OCA\TwinSweep\Service\DedupeService;
 use Symfony\Component\Console\Command\Command;
 use Symfony\Component\Console\Input\InputArgument;
 use Symfony\Component\Console\Input\InputInterface;
@@ -27,7 +27,7 @@ class DedupeCommand extends Command {
 
 	protected function configure(): void {
 		$this
-			->setName('dupfinderplus:dedupe')
+			->setName('twinsweep:dedupe')
 			->setDescription('Remove duplicates of a group or of every open group (files go to trash)')
 			->addArgument('groupId', InputArgument::OPTIONAL, 'Duplicate group id')
 			->addOption('all', null, InputOption::VALUE_NONE, 'Process every open group, keeping the best copy')

@@ -1,6 +1,6 @@
 <?php
 /**
- * SPDX-FileCopyrightText: 2026 Duplicate Finder Plus contributors
+ * SPDX-FileCopyrightText: 2026 TwinSweep contributors
  * SPDX-License-Identifier: AGPL-3.0-or-later
  *
  * @var array $_ template parameters
@@ -9,7 +9,7 @@
 
 $config = $_['clientConfig'] ?? [];
 ?>
-<div id="dupfinderplus-app" class="df-app"
+<div id="twinsweep-app" class="df-app"
 	 data-config="<?php p(json_encode($config, JSON_HEX_TAG | JSON_HEX_AMP | JSON_HEX_APOS | JSON_HEX_QUOT)); ?>">
 
 	<div id="app-navigation" class="df-navigation">
@@ -50,14 +50,14 @@ $config = $_['clientConfig'] ?? [];
 
 		<div class="df-nav-footer">
 			<div id="df-nav-status" class="df-nav-status" aria-live="polite"></div>
-			<div class="df-version"><?php p($l->t('Duplicate Finder Plus')); ?> <?php p($_['clientConfig']['version'] ?? '1.0.0'); ?></div>
+			<div class="df-version"><?php p($l->t('TwinSweep')); ?> <?php p($_['clientConfig']['version'] ?? '1.0.0'); ?></div>
 		</div>
 	</div>
 
 	<div id="app-content" class="df-content">
 		<header class="df-header">
 			<div class="df-header-text">
-				<h1><?php p($l->t('Duplicate Finder Plus')); ?></h1>
+				<h1><?php p($l->t('TwinSweep')); ?></h1>
 				<p class="df-subtitle"><?php p($l->t('Find and safely remove duplicate files, documents, images and media across every account.')); ?></p>
 			</div>
 			<div class="df-header-actions">

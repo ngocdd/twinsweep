@@ -3,20 +3,20 @@
 declare(strict_types=1);
 
 /**
- * SPDX-FileCopyrightText: 2026 Duplicate Finder Plus contributors
+ * SPDX-FileCopyrightText: 2026 TwinSweep contributors
  * SPDX-License-Identifier: AGPL-3.0-or-later
  */
 
-namespace OCA\DupFinderPlus\Service;
+namespace OCA\TwinSweep\Service;
 
 use InvalidArgumentException;
-use OCA\DupFinderPlus\Db\DismissedMapper;
-use OCA\DupFinderPlus\Db\FileEntry;
-use OCA\DupFinderPlus\Db\FileEntryMapper;
-use OCA\DupFinderPlus\Db\GroupMapper;
-use OCA\DupFinderPlus\Db\GroupMemberMapper;
-use OCA\DupFinderPlus\Db\Scan;
-use OCA\DupFinderPlus\Db\ScanMapper;
+use OCA\TwinSweep\Db\DismissedMapper;
+use OCA\TwinSweep\Db\FileEntry;
+use OCA\TwinSweep\Db\FileEntryMapper;
+use OCA\TwinSweep\Db\GroupMapper;
+use OCA\TwinSweep\Db\GroupMemberMapper;
+use OCA\TwinSweep\Db\Scan;
+use OCA\TwinSweep\Db\ScanMapper;
 use Psr\Log\LoggerInterface;
 
 class ScanRunner {
@@ -143,7 +143,7 @@ class ScanRunner {
 			$scan->setMessage(mb_substr($e->getMessage(), 0, 900));
 			$scan->setFinishedAt(time());
 			$this->save($scan);
-			$this->logger->error('Duplicate Finder Plus: scan {scan} failed: {error}', [
+			$this->logger->error('TwinSweep: scan {scan} failed: {error}', [
 				'scan' => $scanId,
 				'error' => $e->getMessage(),
 			]);

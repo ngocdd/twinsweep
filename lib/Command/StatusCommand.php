@@ -3,14 +3,14 @@
 declare(strict_types=1);
 
 /**
- * SPDX-FileCopyrightText: 2026 Duplicate Finder Plus contributors
+ * SPDX-FileCopyrightText: 2026 TwinSweep contributors
  * SPDX-License-Identifier: AGPL-3.0-or-later
  */
 
-namespace OCA\DupFinderPlus\Command;
+namespace OCA\TwinSweep\Command;
 
-use OCA\DupFinderPlus\Db\ScanMapper;
-use OCA\DupFinderPlus\Service\ScanRunner;
+use OCA\TwinSweep\Db\ScanMapper;
+use OCA\TwinSweep\Service\ScanRunner;
 use Symfony\Component\Console\Command\Command;
 use Symfony\Component\Console\Input\InputInterface;
 use Symfony\Component\Console\Input\InputOption;
@@ -26,7 +26,7 @@ class StatusCommand extends Command {
 
 	protected function configure(): void {
 		$this
-			->setName('dupfinderplus:status')
+			->setName('twinsweep:status')
 			->setDescription('Show duplicate index statistics and recent scans')
 			->addOption('json', null, InputOption::VALUE_NONE, 'Print JSON');
 	}
@@ -43,7 +43,7 @@ class StatusCommand extends Command {
 			return 0;
 		}
 
-		$output->writeln('<info>Duplicate Finder Plus</info>');
+		$output->writeln('<info>TwinSweep</info>');
 		$output->writeln(sprintf('Indexed files:      %d', $stats['filesIndexed']));
 		$output->writeln(sprintf('Indexed bytes:      %s', $this->formatBytes((int)$stats['bytesIndexed'])));
 		$output->writeln(sprintf('Duplicate groups:   %d', $stats['groups']));

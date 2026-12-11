@@ -3,17 +3,17 @@
 declare(strict_types=1);
 
 /**
- * SPDX-FileCopyrightText: 2026 Duplicate Finder Plus contributors
+ * SPDX-FileCopyrightText: 2026 TwinSweep contributors
  * SPDX-License-Identifier: AGPL-3.0-or-later
  */
 
-namespace OCA\DupFinderPlus\Service;
+namespace OCA\TwinSweep\Service;
 
-use OCA\DupFinderPlus\Db\FileEntry;
-use OCA\DupFinderPlus\Service\Hashing\ArchiveHasher;
-use OCA\DupFinderPlus\Service\Hashing\DocumentHasher;
-use OCA\DupFinderPlus\Service\Hashing\MediaHasher;
-use OCA\DupFinderPlus\Service\Hashing\PerceptualHasher;
+use OCA\TwinSweep\Db\FileEntry;
+use OCA\TwinSweep\Service\Hashing\ArchiveHasher;
+use OCA\TwinSweep\Service\Hashing\DocumentHasher;
+use OCA\TwinSweep\Service\Hashing\MediaHasher;
+use OCA\TwinSweep\Service\Hashing\PerceptualHasher;
 use OCP\Files\File;
 use OCP\ITempManager;
 use Psr\Log\LoggerInterface;
@@ -95,13 +95,13 @@ class HashService {
 					$tempPath = null;
 					$needTemp = false;
 					$useDoc = $useArchive = $useMedia = false;
-					$this->logger->debug('Duplicate Finder Plus: skipping temp based hashing for {file}, not enough disk space', ['file' => $name]);
+					$this->logger->debug('TwinSweep: skipping temp based hashing for {file}, not enough disk space', ['file' => $name]);
 				}
 			} catch (\Throwable $e) {
 				$tempPath = null;
 				$useDoc = $useArchive = $useMedia = false;
 				$needTemp = false;
-				$this->logger->debug('Duplicate Finder Plus: temp file failed: {error}', ['error' => $e->getMessage()]);
+				$this->logger->debug('TwinSweep: temp file failed: {error}', ['error' => $e->getMessage()]);
 			}
 		}
 
@@ -149,14 +149,14 @@ class HashService {
 							$result['meta']['kind'] = $doc['kind'];
 						}
 					} catch (\Throwable $e) {
-						$this->logger->debug('Duplicate Finder Plus: document hash failed for {file}: {error}', ['file' => $name, 'error' => $e->getMessage()]);
+						$this->logger->debug('TwinSweep: document hash failed for {file}: {error}', ['file' => $name, 'error' => $e->getMessage()]);
 					}
 				}
 				if ($useArchive) {
 					try {
 						$result['hashArchive'] = $this->archiveHasher->hashFile($tempPath, $name, $mime);
 					} catch (\Throwable $e) {
-						$this->logger->debug('Duplicate Finder Plus: archive hash failed for {file}: {error}', ['file' => $name, 'error' => $e->getMessage()]);
+						$this->logger->debug('TwinSweep: archive hash failed for {file}: {error}', ['file' => $name, 'error' => $e->getMessage()]);
 					}
 				}
 				if ($useMedia) {
@@ -167,7 +167,7 @@ class HashService {
 							$result['meta'] = array_merge($result['meta'], $media['meta']);
 						}
 					} catch (\Throwable $e) {
-						$this->logger->debug('Duplicate Finder Plus: media hash failed for {file}: {error}', ['file' => $name, 'error' => $e->getMessage()]);
+						$this->logger->debug('TwinSweep: media hash failed for {file}: {error}', ['file' => $name, 'error' => $e->getMessage()]);
 					}
 				}
 			} elseif ($useImage) {
@@ -186,7 +186,7 @@ class HashService {
 						$result['meta']['height'] = $image['height'];
 					}
 				} catch (\Throwable $e) {
-					$this->logger->debug('Duplicate Finder Plus: image hash failed for {file}: {error}', ['file' => $name, 'error' => $e->getMessage()]);
+					$this->logger->debug('TwinSweep: image hash failed for {file}: {error}', ['file' => $name, 'error' => $e->getMessage()]);
 				}
 			} elseif ($doExact) {
 				$context = hash_init('sha256');
@@ -199,7 +199,7 @@ class HashService {
 		} catch (\Throwable $e) {
 			$message = $e->getMessage();
 			$result['error'] = mb_substr($message !== '' ? $message : 'Unknown read error', 0, 900);
-			$this->logger->warning('Duplicate Finder Plus: hashing failed for file {file}: {error}', [
+			$this->logger->warning('TwinSweep: hashing failed for file {file}: {error}', [
 				'file' => $entry->getFileId(),
 				'error' => $message,
 			]);

@@ -3,7 +3,7 @@
 declare(strict_types=1);
 
 /**
- * SPDX-FileCopyrightText: 2026 Duplicate Finder Plus contributors
+ * SPDX-FileCopyrightText: 2026 TwinSweep contributors
  * SPDX-License-Identifier: AGPL-3.0-or-later
  *
  * Standalone self-check for the pure hashing primitives. It has no Nextcloud
@@ -17,10 +17,10 @@ require __DIR__ . '/../lib/Service/Hashing/SimHash.php';
 require __DIR__ . '/../lib/Service/Hashing/PerceptualHasher.php';
 require __DIR__ . '/../lib/Service/Hashing/ArchiveHasher.php';
 
-use OCA\DupFinderPlus\Service\Hashing\ArchiveHasher;
-use OCA\DupFinderPlus\Service\Hashing\HashMath;
-use OCA\DupFinderPlus\Service\Hashing\PerceptualHasher;
-use OCA\DupFinderPlus\Service\Hashing\SimHash;
+use OCA\TwinSweep\Service\Hashing\ArchiveHasher;
+use OCA\TwinSweep\Service\Hashing\HashMath;
+use OCA\TwinSweep\Service\Hashing\PerceptualHasher;
+use OCA\TwinSweep\Service\Hashing\SimHash;
 
 $failures = 0;
 

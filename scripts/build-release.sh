@@ -13,7 +13,7 @@ set -euo pipefail
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 cd "$ROOT"
 
-APP_ID="dupfinderplus"
+APP_ID="twinsweep"
 VERSION="${1:-$(xmllint --xpath 'string(/info/version)' appinfo/info.xml)}"
 TAG="v${VERSION}"
 OUT_DIR="build"

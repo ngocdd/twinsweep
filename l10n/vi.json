@@ -1,6 +1,6 @@
 {
 	"translations": {
-		"Duplicate Finder Plus": "Trình tìm trùng lặp",
+		"TwinSweep": "TwinSweep",
 		"Find and safely remove duplicate files, documents, images and media": "Tìm và xoá an toàn các tệp, tài liệu, hình ảnh và media bị trùng lặp",
 		"Find and safely remove duplicate files, documents, images and media across every account.": "Tìm và xoá an toàn các tệp, tài liệu, hình ảnh và media trùng lặp trên mọi tài khoản.",
 		"Duplicates": "Bản trùng",
@@ -23,9 +23,9 @@
 		"Every removal is chained with SHA-256, so an altered history is detectable.": "Mọi thao tác xoá được nối chuỗi bằng SHA-256, nên nếu lịch sử bị sửa sẽ phát hiện được.",
 		"Refresh": "Làm mới",
 		"Administrators only": "Chỉ quản trị viên",
-		"Duplicate Finder Plus scans every account on this server, so only administrators can open it.": "Trình tìm trùng lặp quét mọi tài khoản trên máy chủ này, nên chỉ quản trị viên mới có thể mở.",
+		"TwinSweep scans every account on this server, so only administrators can open it.": "TwinSweep quét mọi tài khoản trên máy chủ này, nên chỉ quản trị viên mới có thể mở.",
 		"Back to Nextcloud": "Quay lại Nextcloud",
-		"Open Duplicate Finder Plus": "Mở Trình tìm trùng lặp",
+		"Open TwinSweep": "Mở TwinSweep",
 		"indexed files": "tệp đã lập chỉ mục",
 		"duplicate groups": "nhóm trùng lặp",
 		"reclaimable": "có thể thu hồi",

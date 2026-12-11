@@ -3,14 +3,14 @@
 declare(strict_types=1);
 
 /**
- * SPDX-FileCopyrightText: 2026 Duplicate Finder Plus contributors
+ * SPDX-FileCopyrightText: 2026 TwinSweep contributors
  * SPDX-License-Identifier: AGPL-3.0-or-later
  */
 
-namespace OCA\DupFinderPlus\Service;
+namespace OCA\TwinSweep\Service;
 
-use OCA\DupFinderPlus\Db\AuditEntry;
-use OCA\DupFinderPlus\Db\AuditMapper;
+use OCA\TwinSweep\Db\AuditEntry;
+use OCA\TwinSweep\Db\AuditMapper;
 
 class AuditService {
 	public function __construct(

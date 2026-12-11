@@ -1,4 +1,4 @@
-# Duplicate Finder Plus
+# TwinSweep
 
 Find and safely remove duplicate files, documents, images and media across every
 account on your Nextcloud server.
@@ -6,7 +6,7 @@ account on your Nextcloud server.
 [![Nextcloud](https://img.shields.io/badge/Nextcloud-31–35-blue)](https://nextcloud.com/)
 [![License](https://img.shields.io/badge/license-AGPL--3.0--or--later-green)](LICENSE)
 
-Duplicate Finder Plus is an admin-only Nextcloud app that indexes user homes,
+TwinSweep is an admin-only Nextcloud app that indexes user homes,
 Group Folders and (optionally) external storages, then groups byte-identical and
 near-identical content so you can review and clean it safely.
 
@@ -46,17 +46,17 @@ near-identical content so you can review and clean it safely.
 
 ## Install
 
-From the Nextcloud App Store, search for **Duplicate Finder Plus** (once
+From the Nextcloud App Store, search for **TwinSweep** (once
 published), or install the release archive from the
-[releases page](https://github.com/ngocdd/nextcloud-dupfinderplus/releases).
+[releases page](https://github.com/ngocdd/twinsweep/releases).
 
 Manual installation:
 
 ```bash
-git clone https://github.com/ngocdd/nextcloud-dupfinderplus.git /tmp/dupfinderplus
-cp -r /tmp/dupfinderplus /var/www/nextcloud/custom_apps/dupfinderplus
-chown -R www-data:www-data /var/www/nextcloud/custom_apps/dupfinderplus
-sudo -u www-data php /var/www/nextcloud/occ app:enable dupfinderplus
+git clone https://github.com/ngocdd/twinsweep.git /tmp/twinsweep
+cp -r /tmp/twinsweep /var/www/nextcloud/custom_apps/twinsweep
+chown -R www-data:www-data /var/www/nextcloud/custom_apps/twinsweep
+sudo -u www-data php /var/www/nextcloud/occ app:enable twinsweep
 ```
 
 Requirements: **Nextcloud 31–35** and **PHP 8.1+**. Make sure the Nextcloud cron
@@ -64,7 +64,7 @@ job is running; scans advance one bounded batch per cron invocation.
 
 ## Using the app
 
-1. Open **Duplicate Finder Plus** from the Nextcloud navigation as an administrator.
+1. Open **TwinSweep** from the Nextcloud navigation as an administrator.
 2. Click **Scan now** and wait for the background scan to finish.
 3. Filter by duplicate type and review each group with previews.
 4. Click **Preview cleanup**, then confirm. Files go to the trash.
@@ -73,12 +73,12 @@ job is running; scans advance one bounded batch per cron invocation.
 Command line:
 
 ```bash
-occ dupfinderplus:scan --wait
-occ dupfinderplus:status
-occ dupfinderplus:groups --type=image
-occ dupfinderplus:dedupe 42 --dry-run
-occ dupfinderplus:dedupe --all --yes
-occ dupfinderplus:cleanup --prune-missing
+occ twinsweep:scan --wait
+occ twinsweep:status
+occ twinsweep:groups --type=image
+occ twinsweep:dedupe 42 --dry-run
+occ twinsweep:dedupe --all --yes
+occ twinsweep:cleanup --prune-missing
 ```
 
 Optional helpers: `ffprobe` (ffmpeg) for audio/video, `pdftotext`
@@ -87,10 +87,10 @@ perceptual image hashing.
 
 ## Documentation
 
-- [README](https://github.com/ngocdd/nextcloud-dupfinderplus#readme) — full
+- [README](https://github.com/ngocdd/twinsweep#readme) — full
   feature, configuration and architecture reference
-- [Changelog](https://github.com/ngocdd/nextcloud-dupfinderplus/blob/main/CHANGELOG.md)
-- [Issues](https://github.com/ngocdd/nextcloud-dupfinderplus/issues)
+- [Changelog](https://github.com/ngocdd/twinsweep/blob/main/CHANGELOG.md)
+- [Issues](https://github.com/ngocdd/twinsweep/issues)
 
 ## Support the project
 
@@ -98,4 +98,4 @@ perceptual image hashing.
 
 ## License
 
-AGPL-3.0-or-later. See [LICENSE](https://github.com/ngocdd/nextcloud-dupfinderplus/blob/main/LICENSE).
+AGPL-3.0-or-later. See [LICENSE](https://github.com/ngocdd/twinsweep/blob/main/LICENSE).

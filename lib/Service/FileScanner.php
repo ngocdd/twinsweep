@@ -3,15 +3,15 @@
 declare(strict_types=1);
 
 /**
- * SPDX-FileCopyrightText: 2026 Duplicate Finder Plus contributors
+ * SPDX-FileCopyrightText: 2026 TwinSweep contributors
  * SPDX-License-Identifier: AGPL-3.0-or-later
  */
 
-namespace OCA\DupFinderPlus\Service;
+namespace OCA\TwinSweep\Service;
 
-use OCA\DupFinderPlus\Db\FileEntry;
-use OCA\DupFinderPlus\Db\FileEntryMapper;
-use OCA\DupFinderPlus\Db\Scan;
+use OCA\TwinSweep\Db\FileEntry;
+use OCA\TwinSweep\Db\FileEntryMapper;
+use OCA\TwinSweep\Db\Scan;
 use OCP\DB\QueryBuilder\ICompositeExpression;
 use OCP\DB\QueryBuilder\IQueryBuilder;
 use OCP\IConfig;
@@ -158,7 +158,7 @@ class FileScanner {
 			$this->db->commit();
 		} catch (\Throwable $e) {
 			$this->db->rollBack();
-			$this->logger->error('Duplicate Finder Plus: collecting files failed: {error}', ['error' => $e->getMessage()]);
+			$this->logger->error('TwinSweep: collecting files failed: {error}', ['error' => $e->getMessage()]);
 			throw $e;
 		}
 

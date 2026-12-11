@@ -3,17 +3,17 @@
 declare(strict_types=1);
 
 /**
- * SPDX-FileCopyrightText: 2026 Duplicate Finder Plus contributors
+ * SPDX-FileCopyrightText: 2026 TwinSweep contributors
  * SPDX-License-Identifier: AGPL-3.0-or-later
  */
 
-namespace OCA\DupFinderPlus\Service;
+namespace OCA\TwinSweep\Service;
 
 use InvalidArgumentException;
 use OCP\IConfig;
 
 class SettingsService {
-	public const APP_ID = 'dupfinderplus';
+	public const APP_ID = 'twinsweep';
 
 	/** @var array<string, array{type: string, default: mixed}> */
 	private const DEFINITIONS = [

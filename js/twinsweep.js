@@ -1,12 +1,12 @@
 /**
- * SPDX-FileCopyrightText: 2026 Duplicate Finder Plus contributors
+ * SPDX-FileCopyrightText: 2026 TwinSweep contributors
  * SPDX-License-Identifier: AGPL-3.0-or-later
  */
 
 (function () {
 	'use strict';
 
-	const root = document.getElementById('dupfinderplus-app');
+	const root = document.getElementById('twinsweep-app');
 	if (!root) {
 		return;
 	}
@@ -18,7 +18,7 @@
 		config = {};
 	}
 
-	const API_BASE = (config.baseUrl || (window.OC ? OC.generateUrl('/apps/dupfinderplus') : '/apps/dupfinderplus')).replace(/\/+$/, '');
+	const API_BASE = (config.baseUrl || (window.OC ? OC.generateUrl('/apps/twinsweep') : '/apps/twinsweep')).replace(/\/+$/, '');
 	const TYPE_META = {
 		exact: { label: 'Exact copies', icon: 'copy' },
 		image: { label: 'Similar images', icon: 'image' },
@@ -59,7 +59,7 @@
 
 	function t(text, vars) {
 		if (typeof window.t === 'function') {
-			return window.t('dupfinderplus', text, vars);
+			return window.t('twinsweep', text, vars);
 		}
 		if (!vars) {
 			return text;

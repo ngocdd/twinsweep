@@ -3,15 +3,15 @@
 declare(strict_types=1);
 
 /**
- * SPDX-FileCopyrightText: 2026 Duplicate Finder Plus contributors
+ * SPDX-FileCopyrightText: 2026 TwinSweep contributors
  * SPDX-License-Identifier: AGPL-3.0-or-later
  */
 
-namespace OCA\DupFinderPlus\Command;
+namespace OCA\TwinSweep\Command;
 
-use OCA\DupFinderPlus\Db\DismissedMapper;
-use OCA\DupFinderPlus\Db\FileEntryMapper;
-use OCA\DupFinderPlus\Service\ScanRunner;
+use OCA\TwinSweep\Db\DismissedMapper;
+use OCA\TwinSweep\Db\FileEntryMapper;
+use OCA\TwinSweep\Service\ScanRunner;
 use Symfony\Component\Console\Command\Command;
 use Symfony\Component\Console\Input\InputInterface;
 use Symfony\Component\Console\Input\InputOption;
@@ -28,7 +28,7 @@ class CleanupCommand extends Command {
 
 	protected function configure(): void {
 		$this
-			->setName('dupfinderplus:cleanup')
+			->setName('twinsweep:cleanup')
 			->setDescription('Prune stale index rows, old dismissals or clear the whole index')
 			->addOption('prune-missing', null, InputOption::VALUE_NONE, 'Remove index rows whose file no longer exists')
 			->addOption('prune-dismissed', null, InputOption::VALUE_REQUIRED, 'Remove ignored groups older than N days')

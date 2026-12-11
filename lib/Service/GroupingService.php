@@ -3,20 +3,20 @@
 declare(strict_types=1);
 
 /**
- * SPDX-FileCopyrightText: 2026 Duplicate Finder Plus contributors
+ * SPDX-FileCopyrightText: 2026 TwinSweep contributors
  * SPDX-License-Identifier: AGPL-3.0-or-later
  */
 
-namespace OCA\DupFinderPlus\Service;
+namespace OCA\TwinSweep\Service;
 
-use OCA\DupFinderPlus\Db\DismissedMapper;
-use OCA\DupFinderPlus\Db\FileEntry;
-use OCA\DupFinderPlus\Db\FileEntryMapper;
-use OCA\DupFinderPlus\Db\Group;
-use OCA\DupFinderPlus\Db\GroupMapper;
-use OCA\DupFinderPlus\Db\GroupMember;
-use OCA\DupFinderPlus\Db\GroupMemberMapper;
-use OCA\DupFinderPlus\Service\Hashing\HashMath;
+use OCA\TwinSweep\Db\DismissedMapper;
+use OCA\TwinSweep\Db\FileEntry;
+use OCA\TwinSweep\Db\FileEntryMapper;
+use OCA\TwinSweep\Db\Group;
+use OCA\TwinSweep\Db\GroupMapper;
+use OCA\TwinSweep\Db\GroupMember;
+use OCA\TwinSweep\Db\GroupMemberMapper;
+use OCA\TwinSweep\Service\Hashing\HashMath;
 use OCP\IDBConnection;
 use Psr\Log\LoggerInterface;
 
@@ -79,7 +79,7 @@ class GroupingService {
 			return $created;
 		} catch (\Throwable $e) {
 			$this->db->rollBack();
-			$this->logger->error('Duplicate Finder Plus: grouping failed for {type}: {error}', [
+			$this->logger->error('TwinSweep: grouping failed for {type}: {error}', [
 				'type' => $type,
 				'error' => $e->getMessage(),
 			]);
@@ -226,7 +226,7 @@ class GroupingService {
 			}
 		}
 		if ($truncated) {
-			$this->logger->warning('Duplicate Finder Plus: perceptual comparison cap reached for {type}, results are partial', ['type' => $type]);
+			$this->logger->warning('TwinSweep: perceptual comparison cap reached for {type}, results are partial', ['type' => $type]);
 		}
 
 		$components = [];

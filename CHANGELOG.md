@@ -2,6 +2,7 @@
 
 ## 1.0.1 — 2026-12-11
 
+* Renamed the app to **TwinSweep** (app id `twinsweep`) before the first public release.
 * Fixed NC 35 `CompositeExpression` return type in the file scanner.
 * Tightened document matching: default distance 3, same document kind
   (text/sheet/slides) and comparable extracted text length; fixes false
@@ -27,5 +28,5 @@ Initial release.
 * Group review UI with previews, keeper selection, bulk dry-run and cleanup.
 * Share and tag/favourite transfer to the kept copy (same owner only).
 * SHA-256 chained audit log.
-* `occ dupfinderplus:{scan,status,groups,dedupe,cleanup}` commands.
+* `occ twinsweep:{scan,status,groups,dedupe,cleanup}` commands.
 * Settings UI and Nextcloud admin settings summary.

@@ -3,11 +3,11 @@
 declare(strict_types=1);
 
 /**
- * SPDX-FileCopyrightText: 2026 Duplicate Finder Plus contributors
+ * SPDX-FileCopyrightText: 2026 TwinSweep contributors
  * SPDX-License-Identifier: AGPL-3.0-or-later
  */
 
-namespace OCA\DupFinderPlus\Service\Hashing;
+namespace OCA\TwinSweep\Service\Hashing;
 
 /**
  * Difference hash (dHash) with a 9x8 grayscale grid -> 64 bit fingerprint.

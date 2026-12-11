@@ -3,24 +3,24 @@
 declare(strict_types=1);
 
 /**
- * SPDX-FileCopyrightText: 2026 Duplicate Finder Plus contributors
+ * SPDX-FileCopyrightText: 2026 TwinSweep contributors
  * SPDX-License-Identifier: AGPL-3.0-or-later
  */
 
-namespace OCA\DupFinderPlus\Controller;
+namespace OCA\TwinSweep\Controller;
 
-use OCA\DupFinderPlus\Db\AuditMapper;
-use OCA\DupFinderPlus\Db\FileEntry;
-use OCA\DupFinderPlus\Db\FileEntryMapper;
-use OCA\DupFinderPlus\Db\Group;
-use OCA\DupFinderPlus\Db\GroupMapper;
-use OCA\DupFinderPlus\Db\GroupMember;
-use OCA\DupFinderPlus\Db\GroupMemberMapper;
-use OCA\DupFinderPlus\Db\ScanMapper;
-use OCA\DupFinderPlus\Service\DedupeService;
-use OCA\DupFinderPlus\Service\GroupingService;
-use OCA\DupFinderPlus\Service\ScanRunner;
-use OCA\DupFinderPlus\Service\SettingsService;
+use OCA\TwinSweep\Db\AuditMapper;
+use OCA\TwinSweep\Db\FileEntry;
+use OCA\TwinSweep\Db\FileEntryMapper;
+use OCA\TwinSweep\Db\Group;
+use OCA\TwinSweep\Db\GroupMapper;
+use OCA\TwinSweep\Db\GroupMember;
+use OCA\TwinSweep\Db\GroupMemberMapper;
+use OCA\TwinSweep\Db\ScanMapper;
+use OCA\TwinSweep\Service\DedupeService;
+use OCA\TwinSweep\Service\GroupingService;
+use OCA\TwinSweep\Service\ScanRunner;
+use OCA\TwinSweep\Service\SettingsService;
 use OCP\AppFramework\Controller;
 use OCP\AppFramework\Http;
 use OCP\AppFramework\Http\JSONResponse;
@@ -308,7 +308,7 @@ class ApiController extends Controller {
 			'mime' => $entry?->getMime(),
 			'distance' => (int)$member->getDistance(),
 			'isKeeper' => $fileId === $keeperId,
-			'previewUrl' => $this->urlGenerator->linkToRoute('dupfinderplus.page.preview', ['fileId' => $fileId]),
+			'previewUrl' => $this->urlGenerator->linkToRoute('twinsweep.page.preview', ['fileId' => $fileId]),
 		];
 	}
 

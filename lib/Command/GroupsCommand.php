@@ -3,15 +3,15 @@
 declare(strict_types=1);
 
 /**
- * SPDX-FileCopyrightText: 2026 Duplicate Finder Plus contributors
+ * SPDX-FileCopyrightText: 2026 TwinSweep contributors
  * SPDX-License-Identifier: AGPL-3.0-or-later
  */
 
-namespace OCA\DupFinderPlus\Command;
+namespace OCA\TwinSweep\Command;
 
-use OCA\DupFinderPlus\Db\FileEntryMapper;
-use OCA\DupFinderPlus\Db\Group;
-use OCA\DupFinderPlus\Db\GroupMapper;
+use OCA\TwinSweep\Db\FileEntryMapper;
+use OCA\TwinSweep\Db\Group;
+use OCA\TwinSweep\Db\GroupMapper;
 use Symfony\Component\Console\Command\Command;
 use Symfony\Component\Console\Helper\Table;
 use Symfony\Component\Console\Input\InputInterface;
@@ -28,7 +28,7 @@ class GroupsCommand extends Command {
 
 	protected function configure(): void {
 		$this
-			->setName('dupfinderplus:groups')
+			->setName('twinsweep:groups')
 			->setDescription('List duplicate groups')
 			->addOption('type', 't', InputOption::VALUE_REQUIRED, 'exact, image, document, archive or media')
 			->addOption('limit', 'l', InputOption::VALUE_REQUIRED, 'Maximum number of groups', '50');

@@ -3,18 +3,18 @@
 declare(strict_types=1);
 
 /**
- * SPDX-FileCopyrightText: 2026 Duplicate Finder Plus contributors
+ * SPDX-FileCopyrightText: 2026 TwinSweep contributors
  * SPDX-License-Identifier: AGPL-3.0-or-later
  */
 
-namespace OCA\DupFinderPlus\Service;
+namespace OCA\TwinSweep\Service;
 
 use InvalidArgumentException;
-use OCA\DupFinderPlus\Db\FileEntry;
-use OCA\DupFinderPlus\Db\FileEntryMapper;
-use OCA\DupFinderPlus\Db\Group;
-use OCA\DupFinderPlus\Db\GroupMapper;
-use OCA\DupFinderPlus\Db\GroupMemberMapper;
+use OCA\TwinSweep\Db\FileEntry;
+use OCA\TwinSweep\Db\FileEntryMapper;
+use OCA\TwinSweep\Db\Group;
+use OCA\TwinSweep\Db\GroupMapper;
+use OCA\TwinSweep\Db\GroupMemberMapper;
 use OCP\Files\Node;
 use OCP\Files\NotFoundException;
 use OCP\IDBConnection;
@@ -155,7 +155,7 @@ class DedupeService {
 					// Already gone: remove it from the index below.
 				} catch (\Throwable $e) {
 					$summary['errors'][] = ['fileId' => $fileId, 'name' => $entry->getName(), 'error' => $e->getMessage()];
-					$this->logger->warning('Duplicate Finder Plus: unable to delete {file}: {error}', [
+					$this->logger->warning('TwinSweep: unable to delete {file}: {error}', [
 						'file' => $fileId,
 						'error' => $e->getMessage(),
 					]);
@@ -267,7 +267,7 @@ class DedupeService {
 				$transferred++;
 			} catch (\Throwable $e) {
 				$failed++;
-				$this->logger->warning('Duplicate Finder Plus: cannot transfer a share for {file}: {error}', [
+				$this->logger->warning('TwinSweep: cannot transfer a share for {file}: {error}', [
 					'file' => $entry->getFileId(),
 					'error' => $e->getMessage(),
 				]);
@@ -308,7 +308,7 @@ class DedupeService {
 			$tags->addMultiple($tagList, false, $keeperId);
 			return count($tagList);
 		} catch (\Throwable $e) {
-			$this->logger->debug('Duplicate Finder Plus: cannot transfer tags: {error}', ['error' => $e->getMessage()]);
+			$this->logger->debug('TwinSweep: cannot transfer tags: {error}', ['error' => $e->getMessage()]);
 			return 0;
 		}
 	}
