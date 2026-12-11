@@ -1,0 +1,7 @@
+# Files that should not ship inside the App Store release archive.
+/tests export-ignore
+/.github export-ignore
+/.gitignore export-ignore
+/.gitattributes export-ignore
+/docs export-ignore
+/scripts export-ignore
